@@ -46,4 +46,4 @@ GB/T 13734-2008《耳穴名称与定位》国标 93 穴（10 分区），附录 
 见 [构建与发布](构建与发布) 的环境与流程；提交前跑 `flutter analyze` + `flutter test`；关键辨证路径 / 筛选逻辑 / 渲染布局的改动必须补回归测试。约定见仓库 README 的贡献指南。
 
 **Q16：会有 iOS / Windows / Web 版吗？**
-Android 是唯一正式发布平台。代码层已为跨平台做准备（条件导入隔离平台能力、引擎全纯 Dart），Windows 桌面版具备低成本移植条件；iOS 需签名与上架资质，暂无排期。
+Android 是正式发布平台。**Web 版已上线**：`https://jangviktor-web.github.io/nihaixia-app/web/`（结构与功能对齐 App，数据全本地）。代码层已为跨平台做准备（条件导入隔离平台能力、引擎全纯 Dart），Windows 桌面版具备低成本移植条件；iOS 需签名与上架资质，暂无排期。
